@@ -1,0 +1,15 @@
+{
+  "idl": "../target/idl/solana_mvp.json",
+  "scripts": {
+    "js": {
+      "from": "@codama/renderers-js",
+      "args": [
+        ".",
+        {
+          "generatedFolder": "app/generated/solana_mvp",
+          "syncPackageJson": false
+        }
+      ]
+    }
+  }
+}
